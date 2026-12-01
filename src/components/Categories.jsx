@@ -14,7 +14,7 @@ export default function Categories({ onCategory }) {
                 Equipment
               </p>
               <h2 className="categories__title" id="categories-title">
-                Every discipline.<br />One floor.
+                Every discipline.{' '}<br />One floor.
               </h2>
             </div>
             <p className="categories__note">

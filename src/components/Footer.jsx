@@ -15,7 +15,7 @@ export default function Footer() {
     <footer className="footer">
       <div className="container">
         <div className="footer__statement">
-          <span>Built to outlast</span>
+          <span>Built to outlast </span>
           <span>the hype.</span>
         </div>
 

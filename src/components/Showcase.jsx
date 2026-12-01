@@ -151,7 +151,7 @@ export default function Showcase({ onExplore }) {
               Our series
             </p>
             <h2 className="showcase__title" id="showcase-title">
-              Made to move.<br />Built to last.
+              Made to move.{' '}<br />Built to last.
             </h2>
           </div>
           <div className="showcase__hint" aria-hidden="true">

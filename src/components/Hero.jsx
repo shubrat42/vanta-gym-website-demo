@@ -56,7 +56,7 @@ export default function Hero() {
 
           <h1 className="hero__title" id="hero-title">
             <span className="hero__line">
-              <span>Built for the</span>
+              <span>Built for the </span>
             </span>
             <span className="hero__line">
               <span>uncompromising</span>
