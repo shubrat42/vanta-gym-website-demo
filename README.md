@@ -2,6 +2,9 @@
 
 A premium commercial fitness equipment and gym-build website, built as a front-end recreation exercise. Dark cinematic hero, oversized editorial typography, a pinned horizontal series showcase, filterable catalogue, and a validated enquiry form.
 
+- Live demo: https://vanta-gym-website-demo.vercel.app
+- Repository: https://github.com/shubrat42/vanta-gym-website-demo
+
 ## Stack
 
 - React 18 + Vite 5
